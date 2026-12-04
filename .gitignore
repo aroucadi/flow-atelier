@@ -1,0 +1,19 @@
+# Flow Atelier — Git Ignore
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Sensitive local config and credentials (Zero Secrets Exposure)
+data/
+*.env
+*.env.*
+.agile-coach/
+latest_scan.json
+scan_history.json
+jira_config.json
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/

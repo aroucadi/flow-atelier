@@ -1,0 +1,35 @@
+{
+  "name": "flow-atelier",
+  "displayName": "Flow Atelier",
+  "version": "1.0.0",
+  "description": "Engineering delivery flow telemetry, systemic bottleneck diagnostics, and blame-free coaching dispatch studio.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "aroucadi"
+  },
+  "homepage": "https://github.com/aroucadi/flow-atelier",
+  "repository": "https://github.com/aroucadi/flow-atelier",
+  "category": "Developer Tools",
+  "license": "MIT",
+  "keywords": [
+    "flow",
+    "delivery",
+    "lean",
+    "telemetry",
+    "jira",
+    "teamwork-graph",
+    "flow-metrics",
+    "scrum",
+    "kanban",
+    "sidecar",
+    "atelier"
+  ],
+  "skills": [
+    "./skills/flow-radar"
+  ],
+  "suggestedPrompts": [
+    "Open Flow Atelier to review delivery flow across BOP, HDG, and SO40",
+    "Run a Flow Radar diagnostic scan on my active Jira projects",
+    "Draft a blame-free engineering intervention for review queue latency"
+  ]
+}
