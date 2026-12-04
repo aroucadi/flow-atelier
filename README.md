@@ -63,12 +63,20 @@ agy plugin install https://github.com/aroucadi/flow-atelier
 
 <br/>
 
-#### Claude Code
+#### Claude Code (Marketplace or Git)
+```bash
+/plugin marketplace add aroucadi/flow-atelier
+```
+Or via manual clone:
 ```bash
 git clone https://github.com/aroucadi/flow-atelier.git ~/.claude/plugins/flow-atelier
 ```
 
-#### OpenAI Codex
+#### OpenAI Codex & Open Agent Skills
+```bash
+npx skills add aroucadi/flow-atelier
+```
+Or via manual clone:
 ```bash
 git clone https://github.com/aroucadi/flow-atelier.git ~/.codex/skills/flow-atelier
 ```

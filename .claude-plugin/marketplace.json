@@ -1,0 +1,35 @@
+{
+  "name": "flow-atelier-marketplace",
+  "displayName": "Flow Atelier Marketplace",
+  "description": "Official marketplace registry for Flow Atelier and Flow Radar delivery flow telemetry tools.",
+  "owner": {
+    "name": "aroucadi",
+    "url": "https://github.com/aroucadi"
+  },
+  "plugins": [
+    {
+      "name": "flow-atelier",
+      "displayName": "Flow Atelier",
+      "description": "Engineering delivery flow telemetry, systemic bottleneck diagnostics, and blame-free coaching dispatch studio.",
+      "version": "1.0.0",
+      "author": {
+        "name": "aroucadi"
+      },
+      "source": {
+        "type": "git",
+        "url": "https://github.com/aroucadi/flow-atelier.git"
+      },
+      "category": "Developer Tools",
+      "keywords": [
+        "flow",
+        "delivery",
+        "lean",
+        "telemetry",
+        "jira",
+        "flow-metrics",
+        "scrum",
+        "kanban"
+      ]
+    }
+  ]
+}
