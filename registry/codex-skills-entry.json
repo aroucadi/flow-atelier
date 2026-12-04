@@ -1,0 +1,10 @@
+{
+  "name": "flow-radar",
+  "plugin": "flow-atelier",
+  "version": "1.0.0",
+  "type": "skill",
+  "description": "Delivery flow and systemic bottleneck diagnostics for Jira & Atlassian Teamwork Graph.",
+  "path": "skills/flow-radar/SKILL.md",
+  "repository": "https://github.com/aroucadi/flow-atelier",
+  "license": "MIT"
+}

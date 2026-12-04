@@ -1,0 +1,24 @@
+{
+  "name": "flow-atelier",
+  "displayName": "Flow Atelier",
+  "version": "1.0.0",
+  "description": "Engineering delivery flow telemetry, systemic bottleneck diagnostics, and blame-free coaching dispatch studio.",
+  "author": {
+    "name": "aroucadi",
+    "url": "https://github.com/aroucadi"
+  },
+  "homepage": "https://github.com/aroucadi/flow-atelier",
+  "repository": "https://github.com/aroucadi/flow-atelier",
+  "license": "MIT",
+  "skills": [
+    "skills/flow-radar"
+  ],
+  "keywords": [
+    "flow",
+    "delivery",
+    "lean",
+    "telemetry",
+    "jira",
+    "flow-metrics"
+  ]
+}

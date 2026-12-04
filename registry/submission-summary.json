@@ -1,0 +1,22 @@
+{
+  "packageName": "flow-atelier",
+  "version": "1.0.0",
+  "releaseTag": "v1.0.0",
+  "releaseUrl": "https://github.com/aroucadi/flow-atelier/releases/tag/v1.0.0",
+  "sha256": "36bdcafa57378335a1d246daa3fb0d0850ce64b2b65f41a61981e7c416f30566",
+  "registries": {
+    "antigravity": {
+      "targetMarketplace": "antigravity-plugins-partners",
+      "catalogId": "antigravity-plugins-partners/plugin/flow-atelier",
+      "entryFile": "registry/antigravity-partner-entry.json"
+    },
+    "claude": {
+      "target": "claude-code-plugins",
+      "entryFile": "registry/claude-plugin-entry.json"
+    },
+    "codex": {
+      "target": "codex-agent-skills",
+      "entryFile": "registry/codex-skills-entry.json"
+    }
+  }
+}

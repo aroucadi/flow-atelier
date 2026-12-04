@@ -13,7 +13,9 @@ latest_scan.json
 scan_history.json
 jira_config.json
 
-# Test artifacts
+# Test artifacts & distribution
 .pytest_cache/
 .coverage
 htmlcov/
+dist/
+
