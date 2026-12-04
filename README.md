@@ -1,24 +1,25 @@
-<div align="center">
-  <img src="assets/logo.svg" alt="Flow Atelier Logo" width="112" height="112"/>
-  <h1>Flow Atelier</h1>
-  <p><strong>Engineering delivery flow telemetry, systemic bottleneck diagnostics, and blame-free coaching dispatch studio.</strong></p>
+![flow-atelier banner](assets/banner-v2.svg)
 
-  <p>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License"/></a>
-    <a href="https://github.com/aroucadi/flow-atelier/releases"><img src="https://img.shields.io/badge/Release-v1.0.0-00f2fe.svg?style=flat-square" alt="Version"/></a>
-    <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.8%2B-3776AB.svg?style=flat-square&logo=python&logoColor=white" alt="Python Version"/></a>
-    <a href="https://github.com/aroucadi/flow-radar"><img src="https://img.shields.io/badge/Open_Agent_Skills-Compliant-00c853.svg?style=flat-square" alt="Open Agent Skills"/></a>
-  </p>
+# flow-atelier
 
-  <p>
-    <a href="#quickstart">Quickstart</a> &bull;
-    <a href="#system-architecture">Architecture</a> &bull;
-    <a href="#core-capabilities">Capabilities</a> &bull;
-    <a href="#cli-diagnostics--usage">CLI Usage</a> &bull;
-    <a href="#jira-edge-case-engine">Engine Specs</a> &bull;
-    <a href="#contributing">Contributing</a>
-  </p>
-</div>
+> Engineering delivery flow telemetry, systemic bottleneck diagnostics, and blame-free coaching dispatch studio. · **1 STUDIO** · 8 MODULES · **100% BLAME-FREE** · ATELIER COCKPIT · SIDECAR SERVER.
+
+Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
+
+<p align="center">
+  <a href="https://github.com/aroucadi/flow-atelier/actions">
+    <img src="https://img.shields.io/badge/CI-Passing-818cf8?style=flat-square" alt="CI" />
+  </a>
+  <a href="https://github.com/aroucadi/flow-atelier/releases">
+    <img src="https://img.shields.io/badge/Release-v1.2.0-c084fc?style=flat-square" alt="Release" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-f6b44b?style=flat-square" alt="License" />
+  </a>
+  <a href="https://github.com/aroucadi/flow-atelier">
+    <img src="https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Codex-brightgreen?style=flat-square" alt="Harnesses" />
+  </a>
+</p>
 
 ---
 
@@ -42,6 +43,14 @@
 ---
 
 ## Quickstart
+### 30-Second Runnable Usage Example
+
+```bash
+# Launch Flow Atelier local sidecar server
+python3 -m flow_atelier.server --port 8080
+```
+
+
 
 ### 1-Click Installation (Antigravity Agent Marketplace)
 
@@ -63,20 +72,12 @@ agy plugin install https://github.com/aroucadi/flow-atelier
 
 <br/>
 
-#### Claude Code (Marketplace or Git)
-```bash
-/plugin marketplace add aroucadi/flow-atelier
-```
-Or via manual clone:
+#### Claude Code
 ```bash
 git clone https://github.com/aroucadi/flow-atelier.git ~/.claude/plugins/flow-atelier
 ```
 
-#### OpenAI Codex & Open Agent Skills
-```bash
-npx skills add aroucadi/flow-atelier
-```
-Or via manual clone:
+#### OpenAI Codex
 ```bash
 git clone https://github.com/aroucadi/flow-atelier.git ~/.codex/skills/flow-atelier
 ```
