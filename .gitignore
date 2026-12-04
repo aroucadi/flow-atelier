@@ -18,4 +18,5 @@ jira_config.json
 .coverage
 htmlcov/
 dist/
+*.bak
 
