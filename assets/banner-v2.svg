@@ -40,7 +40,7 @@
 
   <!-- Top Metadata Row -->
   <g class="mono" font-size="12" letter-spacing="2.2">
-    <text x="80" y="52" class="dim">FLOW-ATELIER / MAIN / ENGINEERING DELIVERY TELEMETRY & COACHING DISPATCH STUDIO</text>
+    <text x="80" y="52" class="dim">FLOW-ATELIER / MAIN / ENGINEERING DELIVERY TELEMETRY &amp; COACHING DISPATCH STUDIO</text>
     <text x="1840" y="52" text-anchor="end" class="muted">github.com/aroucadi/flow-atelier</text>
   </g>
   <line x1="80" y1="72" x2="1840" y2="72" stroke="#1d1f2b"/>
@@ -101,10 +101,10 @@
       <text x="24" y="60" class="muted">Targeted retrospective experiments for agile leads</text>
       <text x="600" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="624" y="40" class="white" font-weight="800" letter-spacing="1.5">SYSTEMIC BOTTLENECKS</text>
-      <text x="624" y="60" class="muted">Queue time & PR handover delay telemetry</text>
+      <text x="624" y="60" class="muted">Queue time &amp; PR handover delay telemetry</text>
       <text x="1200" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="1224" y="40" class="white" font-weight="800" letter-spacing="1.5">SIDECAR SERVER</text>
-      <text x="1224" y="60" class="muted">Local web dashboard & live flow telemetry</text>
+      <text x="1224" y="60" class="muted">Local web dashboard &amp; live flow telemetry</text>
       <text x="0" y="96" class="accent-hot" font-weight="800">&gt;</text>
       <text x="24" y="96" class="white" font-weight="800" letter-spacing="1.5">TEAMWORK GRAPH</text>
       <text x="24" y="116" class="muted">Unified Atlassian graph event ingestion</text>
@@ -151,7 +151,7 @@
     <line x1="0" y1="34" x2="1760" y2="34" stroke="#202230"/>
     <text x="24" y="58" font-size="13" font-weight="800" fill="#818cf8">&gt;</text>
     <text x="48" y="58" font-size="13" class="white">python3 -m flow_atelier.server --port 8080</text>
-    <text x="560" y="58" font-size="12" class="dim"># Live engineering flow cockpit & dispatch</text>
+    <text x="560" y="58" font-size="12" class="dim"># Live engineering flow cockpit &amp; dispatch</text>
     <text x="1736" y="58" font-size="12" text-anchor="end" fill="#818cf8" font-weight="800">DISPATCH WITH DISCIPLINE</text>
   </g>
 </svg>
