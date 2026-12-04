@@ -1,0 +1,158 @@
+{
+  "source": "snapshot_test_export",
+  "generated_at": "2026-12-02",
+  "squads": [
+    {
+      "project": "BOP",
+      "mode": "Scrum",
+      "sprints": [
+        {
+          "id": 101,
+          "name": "BOP Sprint 13",
+          "state": "closed",
+          "startDate": "2026-11-03T09:00:00.000Z",
+          "endDate": "2026-11-17T18:00:00.000Z",
+          "goal": "Deliver checkout API integration and cart persistence"
+        },
+        {
+          "id": 102,
+          "name": "BOP Sprint 14",
+          "state": "active",
+          "startDate": "2026-11-17T09:00:00.000Z",
+          "endDate": "2026-12-01T18:00:00.000Z",
+          "goal": "Finalize payment webhook listener and invoice generation"
+        }
+      ],
+      "issues": [
+        {
+          "key": "BOP-401",
+          "fields": {
+            "summary": "Implement checkout API contract validation",
+            "issuetype": { "name": "Story" },
+            "status": { "name": "Done", "statusCategory": { "name": "Done" } },
+            "priority": { "name": "High" },
+            "created": "2026-11-04T10:00:00.000Z",
+            "updated": "2026-11-12T14:00:00.000Z",
+            "resolutiondate": "2026-11-12T14:00:00.000Z",
+            "description": "As an API consumer, I want strict JSON schema validation for checkout payloads so invalid requests fail fast with RFC 7807 problem details.\n\nAcceptance Criteria:\nGiven an invalid payload, When POST /checkout is invoked, Then return 400 Bad Request.",
+            "parent": { "key": "BOP-100" },
+            "customfield_10016": 5
+          }
+        },
+        {
+          "key": "BOP-402",
+          "fields": {
+            "summary": "Fix payment retry race condition on concurrent webhooks",
+            "issuetype": { "name": "Bug" },
+            "status": { "name": "Done", "statusCategory": { "name": "Done" } },
+            "priority": { "name": "Critical" },
+            "created": "2026-11-10T08:00:00.000Z",
+            "updated": "2026-11-14T11:00:00.000Z",
+            "resolutiondate": "2026-11-14T11:00:00.000Z",
+            "description": "Concurrent webhook deliveries can duplicate transaction records if idempotency locks release prematurely.",
+            "parent": { "key": "BOP-100" }
+          }
+        },
+        {
+          "key": "BOP-412",
+          "fields": {
+            "summary": "Invoice generation worker background task",
+            "issuetype": { "name": "Story" },
+            "status": { "name": "In Progress", "statusCategory": { "name": "In Progress" } },
+            "priority": { "name": "Medium" },
+            "created": "2026-11-18T09:00:00.000Z",
+            "updated": "2026-11-20T10:00:00.000Z",
+            "description": "Background worker for asynchronous PDF invoice generation.\n\nAcceptance Criteria:\nGiven a paid transaction, When the event fires, Then invoice PDF is stored in GCS within 5 seconds.",
+            "parent": { "key": "BOP-100" },
+            "customfield_10016": 8
+          }
+        },
+        {
+          "key": "BOP-419",
+          "fields": {
+            "summary": "Stripe webhook signature validation helper",
+            "issuetype": { "name": "Story" },
+            "status": { "name": "Code Review", "statusCategory": { "name": "In Progress" } },
+            "priority": { "name": "High" },
+            "created": "2026-11-18T11:00:00.000Z",
+            "updated": "2026-11-21T15:00:00.000Z",
+            "description": "Secure helper library to verify Stripe signature headers and prevent replay attacks.\n\nAcceptance Criteria:\nGiven invalid signature, When verified, Then raise InvalidSignatureException.",
+            "parent": { "key": "BOP-100" },
+            "customfield_10016": 3
+          }
+        },
+        {
+          "key": "BOP-430",
+          "fields": {
+            "summary": "Refactor legacy payment gateway adapter",
+            "issuetype": { "name": "Task" },
+            "status": { "name": "To Do", "statusCategory": { "name": "To Do" } },
+            "priority": { "name": "Low" },
+            "created": "2026-08-01T10:00:00.000Z",
+            "updated": "2026-08-10T10:00:00.000Z",
+            "description": "Legacy cleanup for deprecated SOAP endpoint.",
+            "parent": { "key": "BOP-100" }
+          }
+        }
+      ]
+    },
+    {
+      "project": "SO40",
+      "mode": "Kanban",
+      "sprints": [],
+      "issues": [
+        {
+          "key": "SO40-101",
+          "fields": {
+            "summary": "Customer sync webhook handler",
+            "issuetype": { "name": "Story" },
+            "status": { "name": "Done", "statusCategory": { "name": "Done" } },
+            "priority": { "name": "Medium" },
+            "created": "2026-11-05T08:00:00.000Z",
+            "updated": "2026-11-15T12:00:00.000Z",
+            "resolutiondate": "2026-11-15T12:00:00.000Z",
+            "description": "Synchronize updated customer records with CRM.\n\nAcceptance Criteria:\nGiven customer updated event, When webhook received, Then update CRM within 2 seconds.",
+            "customfield_10016": 5
+          }
+        },
+        {
+          "key": "SO40-102",
+          "fields": {
+            "summary": "Fix customer address postal code validation failure",
+            "issuetype": { "name": "Bug" },
+            "status": { "name": "Done", "statusCategory": { "name": "Done" } },
+            "priority": { "name": "High" },
+            "created": "2026-11-12T09:00:00.000Z",
+            "updated": "2026-11-18T10:00:00.000Z",
+            "resolutiondate": "2026-11-18T10:00:00.000Z",
+            "description": "Postal codes with spaces cause regex failure on French and Canadian addresses."
+          }
+        },
+        {
+          "key": "SO40-103",
+          "fields": {
+            "summary": "Intermittent timeout on partner sync endpoint",
+            "issuetype": { "name": "Bug" },
+            "status": { "name": "In Progress", "statusCategory": { "name": "In Progress" } },
+            "priority": { "name": "High" },
+            "created": "2026-11-14T09:00:00.000Z",
+            "updated": "2026-11-20T10:00:00.000Z",
+            "description": "Partner endpoint times out after 15 seconds during peak hours."
+          }
+        },
+        {
+          "key": "SO40-104",
+          "fields": {
+            "summary": "Blocked by partner API rate limit",
+            "issuetype": { "name": "Task" },
+            "status": { "name": "Blocked", "statusCategory": { "name": "In Progress" } },
+            "priority": { "name": "Critical" },
+            "created": "2026-11-15T09:00:00.000Z",
+            "updated": "2026-11-20T10:00:00.000Z",
+            "description": "Partner quota exceeded. Waiting for commercial quota extension."
+          }
+        }
+      ]
+    }
+  ]
+}
